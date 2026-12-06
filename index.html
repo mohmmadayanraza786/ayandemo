@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nasha Sports - Sports news, live scores and shopping.">
+  <title>NASHA SPORTS | Live the Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">🏆 NASHA <span>SPORTS</span></a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#score">Score</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">WELCOME TO NASHA SPORTS</p>
+    <h1>LIVE THE GAME.<br><span>LOVE THE SPORT.</span></h1>
+    <p>Your ultimate destination for sports news, live scores and sports shopping.</p>
+    <a href="#shop" class="btn">EXPLORE SHOP</a>
+  </div>
+</section>
+
+<section class="section" id="shop">
+  <div class="section-heading">
+    <p class="tag">OUR COLLECTION</p>
+    <h2>SPORTS <span>SHOP</span></h2>
+    <p>Get ready for your next big game.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card">
+      <div class="product-image">🏏</div>
+      <h3>Cricket Equipment</h3>
+      <p>Bats, balls and cricket accessories.</p>
+      <a href="#contact" class="small-btn">Enquire Now</a>
+    </article>
+
+    <article class="card">
+      <div class="product-image">⚽</div>
+      <h3>Football Collection</h3>
+      <p>Football, jerseys and accessories.</p>
+      <a href="#contact" class="small-btn">Enquire Now</a>
+    </article>
+
+    <article class="card">
+      <div class="product-image">👟</div>
+      <h3>Sports Shoes</h3>
+      <p>Comfortable shoes for every athlete.</p>
+      <a href="#contact" class="small-btn">Enquire Now</a>
+    </article>
+  </div>
+</section>
+
+<section class="section score-section" id="score">
+  <div class="section-heading">
+    <p class="tag">STAY UPDATED</p>
+    <h2>MATCH <span>CENTER</span></h2>
+    <p>Latest match information and results.</p>
+  </div>
+
+  <div class="score-card">
+    <p class="live">● MATCH UPDATE</p>
+    <h3>INDIA 🇮🇳 vs AUSTRALIA 🇦🇺</h3>
+    <p>Live scores will appear here when a sports data service is connected.</p>
+    <span class="score-label">Coming Soon</span>
+  </div>
+</section>
+
+<section class="section" id="blog">
+  <div class="section-heading">
+    <p class="tag">LATEST UPDATES</p>
+    <h2>SPORTS <span>BLOG</span></h2>
+  </div>
+
+  <div class="cards">
+    <article class="card blog-card">
+      <div class="blog-image">🏆</div>
+      <h3>Cricket Updates</h3>
+      <p>Read the latest cricket news and match updates.</p>
+      <a href="#contact" class="text-link">Read More →</a>
+    </article>
+
+    <article class="card blog-card">
+      <div class="blog-image">⚽</div>
+      <h3>Football News</h3>
+      <p>Discover football news, teams and tournaments.</p>
+      <a href="#contact" class="text-link">Read More →</a>
+    </article>
+
+    <article class="card blog-card">
+      <div class="blog-image">🏀</div>
+      <h3>Other Sports</h3>
+      <p>Explore updates from sports around the world.</p>
+      <a href="#contact" class="text-link">Read More →</a>
+    </article>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="section-heading">
+    <p class="tag">GET IN TOUCH</p>
+    <h2>CONTACT <span>US</span></h2>
+    <p>Have a question? Send us a message.</p>
+  </div>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn">SEND MESSAGE</button>
+    <p id="formStatus" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <a href="#home" class="logo">🏆 NASHA <span>SPORTS</span></a>
+  <p>Live the Game. Love the Sport.</p>
+  <p>© 2026 Nasha Sports. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
